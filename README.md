@@ -7,3 +7,5 @@ This Python program connects **Assetto Corsa** to a **2DOF motion simulator** dr
 - **Surge** – Acceleration and braking forces
 - **Sway** – Cornering and lateral G-forces
 - **Heave** – Road bumps and elevation changes
+
+The mixer will be updated soon!
